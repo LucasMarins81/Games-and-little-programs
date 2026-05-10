@@ -1,0 +1,43 @@
+# that was the algorythm i used to make the 21 game
+# date: 05/04/2025
+
+
+jogo 21: 
+
+selecione limite de cartas computador:
+
+jogador 2 cartas
+comp 2 cartas
+
+se cartas comp maiores que 20
+	desistir
+se nao
+continuar?
+se não e cartas jog maiores que comp
+	ganhou
+se nao e cartas jog menores que comp
+	perdeu
+se sim:
+LOOP.	pegar outra carta (3 cartas)
+.	se for maior que 21:
+.		perdeu
+.	se for menor que 21
+.		continuar ou desistir?
+.			desistir e cartas jog maiores que comp
+.				ganhou
+.			desistir e cartas jog menores que comp
+.				perdeu
+.			continuar
+.				comp pega carta (3 cartas)
+.					se carta comp maior que 21
+.						GANHOU
+.					se carta comp maior que limite e carta comp maior que carta jog
+.						perdeu
+.					se carta comp maior que limite e carta comp menor que carta jog
+.						ganhou
+.					se não
+.						print(o computador pegou as cartas)
+						
+							
+
+		
